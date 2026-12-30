@@ -10,7 +10,7 @@
   A download:  { title, desc, file, meta }  for a file in the downloads/ folder
                { title, desc, url,  meta }  for a link that opens elsewhere
 */
-const F = "https://www.figma.com/slides/";
+const F = "https://www.figma.com/deck/";
 const CLASS_FILE = "https://www.figma.com/design/zTqkpU6krNMk4VL2Y5JEhz";
 
 window.DK = {
