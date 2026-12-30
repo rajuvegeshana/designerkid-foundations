@@ -20,7 +20,7 @@ Edit `assets/materials.js`. The comment at the top explains each field.
 
 ## Add a new guide
 
-Copy one of the guide pages, change the title, text and the checklist's `data-key`, then add a link to it in the Career kit list in `index.html`.
+Copy one of the guide pages, change the title and text, then add a link to it in the Career kit list in `index.html`.
 
 ## Before sharing with students
 

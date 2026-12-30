@@ -64,10 +64,6 @@ img, svg { max-width: 100%; }
 .search svg { position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: var(--plum-3); pointer-events: none; }
 .search input { width: 100%; font: inherit; color: var(--plum); background: var(--white); border: 0; border-radius: 12px; padding: 0.85rem 1rem 0.85rem 2.9rem; }
 .search input::placeholder { color: var(--plum-3); }
-.progress { flex: 0 1 16rem; color: var(--lav-4); font-size: 0.95rem; }
-.progress strong { color: var(--white); font-variant-numeric: tabular-nums; }
-.progress .bar { height: 6px; border-radius: 3px; background: rgba(255, 255, 255, 0.18); margin-top: 0.5rem; overflow: hidden; }
-.progress .bar i { display: block; height: 100%; width: 0; background: var(--lav-3); border-radius: 3px; transition: width 0.6s var(--ease); }
 .weeknav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.75rem; padding: 0; list-style: none; }
 .weeknav a { display: block; color: var(--white); text-decoration: none; font-size: 0.9rem; font-weight: 500; border: 1px solid rgba(255, 255, 255, 0.28); padding: 0.4rem 0.85rem; border-radius: 999px; transition: background 0.2s var(--ease); }
 .weeknav a:hover { background: rgba(255, 255, 255, 0.12); }
@@ -83,16 +79,13 @@ img, svg { max-width: 100%; }
 .week h3 { font-size: 1.25rem; font-weight: 700; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.75rem; padding-bottom: 0.85rem; border-bottom: 2px solid var(--plum); }
 .week h3 small { font-size: 0.95rem; font-weight: 500; color: var(--plum-3); letter-spacing: 0; }
 .rows { list-style: none; margin: 0; padding: 0; }
-.row { display: grid; grid-template-columns: 2.75rem minmax(0, 1fr) auto auto; gap: 0.25rem 1.25rem; align-items: center; padding: 1rem 0.75rem; margin: 0 -0.75rem; border-bottom: 1px solid var(--line); border-radius: 10px; transition: background 0.2s var(--ease); }
+.row { display: grid; grid-template-columns: 2.75rem minmax(0, 1fr) auto; gap: 0.25rem 1.25rem; align-items: center; padding: 1rem 0.75rem; margin: 0 -0.75rem; border-bottom: 1px solid var(--line); border-radius: 10px; transition: background 0.2s var(--ease); }
 .row:hover { background: var(--lav-2); }
 .row .num { font-weight: 700; color: var(--purple-d); font-variant-numeric: tabular-nums; align-self: start; padding-top: 0.1rem; }
 .row .what b { font-weight: 600; font-size: 1.05rem; }
 .row .kind { font-size: 0.8rem; font-weight: 600; color: var(--plum-2); background: var(--lav); border-radius: 999px; padding: 0.1rem 0.55rem; margin-left: 0.5rem; white-space: nowrap; vertical-align: 0.1em; }
 .row .desc { display: block; color: var(--plum-2); font-size: 0.95rem; }
 .row .links { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: flex-end; }
-.row.is-done .what b { text-decoration: line-through; text-decoration-color: var(--lav-3); }
-.done { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.9rem; color: var(--plum-2); cursor: pointer; padding: 0.35rem 0.25rem; }
-.done input { width: 1.15rem; height: 1.15rem; margin: 0; }
 .empty { display: none; padding: 2.5rem 0; color: var(--plum-2); }
 .empty.show { display: block; }
 
@@ -167,13 +160,6 @@ img, svg { max-width: 100%; }
 .prose table { border-collapse: collapse; width: 100%; font-size: 0.97rem; }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 0.7rem 0.9rem 0.7rem 0; border-bottom: 1px solid var(--line); }
 .prose th { font-weight: 700; border-bottom: 2px solid var(--plum); white-space: nowrap; }
-.checklist { list-style: none; padding: 0 !important; margin: 1rem 0 0; border-top: 2px solid var(--plum); }
-.checklist li { margin: 0; border-bottom: 1px solid var(--line); }
-.checklist label { display: flex; gap: 0.85rem; align-items: flex-start; padding: 0.8rem 0.5rem; cursor: pointer; border-radius: 8px; transition: background 0.2s var(--ease); }
-.checklist label:hover { background: var(--lav-2); }
-.checklist input { width: 1.2rem; height: 1.2rem; margin: 0.25rem 0 0; flex: none; }
-.checklist input:checked + span { color: var(--plum-3); text-decoration: line-through; text-decoration-color: var(--lav-3); }
-.check-count { color: var(--plum-2); font-size: 0.95rem; font-variant-numeric: tabular-nums; }
 .next { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 3.5rem; padding-top: 2rem; border-top: 1px solid var(--line); }
 .next a { text-decoration: none; color: var(--plum); border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.15rem; transition: background 0.2s var(--ease), border-color 0.2s var(--ease); }
 .next a:hover { background: var(--lav-2); border-color: var(--lav-3); }
@@ -201,7 +187,6 @@ img, svg { max-width: 100%; }
   .hero { padding: 2.25rem 0 2rem; }
   .row { grid-template-columns: 2.25rem minmax(0, 1fr); row-gap: 0.6rem; }
   .row .links { grid-column: 2; justify-content: flex-start; }
-  .row .done { grid-column: 2; justify-self: start; }
   .files li, .kit a { grid-template-columns: minmax(0, 1fr); }
   .files .acts { justify-content: flex-start; }
   .kit svg { display: none; }
@@ -222,7 +207,7 @@ img, svg { max-width: 100%; }
   .prose { max-width: none; font-size: 10.5pt; }
   .prose h2 { break-after: avoid; margin-top: 1.5rem; }
   .template { background: none; color: #000; border: 1px solid #999; }
-  .example, .pair > div, .checklist li { break-inside: avoid; }
+  .example, .pair > div { break-inside: avoid; }
   a { color: #000; text-decoration: none; }
 }
 
