@@ -213,3 +213,77 @@ img, svg { max-width: 100%; }
 
 /* Inline code, e.g. file names and addresses */
 .prose code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.9em; background: var(--lav); border-radius: 6px; padding: 0.1em 0.4em; overflow-wrap: anywhere; }
+
+/* Tabs, used for worked examples */
+.tabs { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1.25rem 0 1rem; }
+.tabs button { font: inherit; font-size: 0.92rem; font-weight: 600; color: var(--plum-2); background: var(--white); border: 1px solid var(--lav-3); border-radius: 999px; padding: 0.45rem 0.95rem; cursor: pointer; transition: background 0.2s var(--ease), color 0.2s var(--ease), border-color 0.2s var(--ease); }
+.tabs button:hover { background: var(--lav); color: var(--plum); }
+.tabs button[aria-selected="true"], .tabs button[aria-pressed="true"] { background: var(--plum); border-color: var(--plum); color: var(--white); }
+.panel > h3:first-child { margin-top: 0.5rem; }
+.panel .who { color: var(--plum-2); font-size: 0.98rem; }
+
+/* A page of paper: example CVs and case studies */
+.sheet { background: var(--white); border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 18px 40px -28px rgba(36, 19, 61, 0.45); padding: 1.75rem 1.9rem; margin: 1.25rem 0; font-size: 0.92rem; line-height: 1.55; }
+.sheet .name { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; margin: 0; }
+.sheet .role { font-weight: 600; color: var(--purple-d); margin: 0.15rem 0 0.25rem; }
+.sheet .contact { color: var(--plum-2); font-size: 0.86rem; margin: 0; overflow-wrap: anywhere; }
+.sheet h4 { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--plum); margin: 1.2rem 0 0.45rem; padding-bottom: 0.3rem; border-bottom: 1px solid var(--plum); }
+.sheet p { margin: 0 0 0.5em; }
+.sheet .item { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; font-weight: 600; margin-top: 0.6rem; }
+.sheet .item span { font-weight: 400; color: var(--plum-3); font-variant-numeric: tabular-nums; }
+.sheet .sub { color: var(--plum-2); margin: 0; }
+.sheet ul { padding-left: 1.1rem; margin: 0.25rem 0 0; }
+.sheet li { margin-bottom: 0.2em; }
+.sheet.study { font-size: 0.98rem; line-height: 1.65; }
+.sheet.study h4 { text-transform: none; letter-spacing: -0.01em; font-size: 1.08rem; border: 0; padding: 0; margin: 1.4rem 0 0.35rem; }
+.sheet.study .part { display: block; font-size: 0.8rem; font-weight: 600; color: var(--plum-3); letter-spacing: 0; }
+.sheet.study blockquote { margin: 0.6rem 0; padding: 0.6rem 0.9rem; background: var(--lav-2); border-radius: 10px; color: var(--plum-2); }
+.shot { display: grid; place-items: center; text-align: center; background: var(--lav); color: var(--plum-2); border: 1px dashed var(--lav-3); border-radius: 10px; padding: 1.1rem 1rem; margin: 0.75rem 0; font-size: 0.88rem; }
+.why { margin: 1rem 0 0; }
+.why p { font-weight: 700; margin-bottom: 0.35rem; }
+
+/* Portfolio home page mock */
+.mock { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin: 1.25rem 0; box-shadow: 0 18px 40px -28px rgba(36, 19, 61, 0.45); background: var(--white); }
+.mock .bar { display: flex; align-items: center; gap: 0.75rem; background: var(--lav-2); border-bottom: 1px solid var(--line); padding: 0.55rem 0.9rem; font-size: 0.8rem; color: var(--plum-3); }
+.mock .bar i { width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--lav-3); display: inline-block; margin-right: 0.25rem; }
+.mock .bar span { background: var(--white); border: 1px solid var(--line); border-radius: 999px; padding: 0.15rem 0.75rem; overflow-wrap: anywhere; }
+.mock .body { padding: 1.5rem 1.6rem 1.25rem; }
+.mock .intro { font-size: 1.3rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.3; margin: 0 0 0.35rem; }
+.mock .links { font-size: 0.86rem; color: var(--plum-3); margin: 0 0 1.1rem; }
+.mock .proj { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 1rem; align-items: center; padding: 0.9rem 0; border-top: 1px solid var(--line); font-size: 0.94rem; }
+.mock .proj .shot { margin: 0; min-height: 5.5rem; font-size: 0.8rem; padding: 0.6rem; }
+.mock .proj b { display: block; font-size: 1.02rem; }
+.mock .proj small { color: var(--plum-3); font-size: 0.84rem; }
+
+/* Try it: reveal a stronger version */
+.drill, .qa { border-bottom: 1px solid var(--line); }
+.drills, .qlist { border-top: 2px solid var(--plum); margin: 1rem 0 1.5rem; }
+.drill summary, .qa summary { cursor: pointer; padding: 0.8rem 0.25rem; font-weight: 600; border-radius: 8px; transition: background 0.2s var(--ease); }
+.drill summary:hover, .qa summary:hover { background: var(--lav-2); }
+.drill summary::marker, .qa summary::marker { color: var(--purple-d); }
+.drill > div, .qa > div { padding: 0 0.25rem 1rem 1.35rem; color: var(--plum-2); }
+.drill > div > :last-child, .qa > div > :last-child { margin-bottom: 0; }
+.drill summary small { display: block; font-weight: 500; color: var(--plum-3); font-size: 0.84rem; padding-left: 1.1rem; }
+
+/* Interview question bank */
+.qtools { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; align-items: center; margin: 1.25rem 0 0.5rem; }
+.qtools .tabs { margin: 0; }
+.qsearch { flex: 1 1 14rem; font: inherit; font-size: 0.95rem; color: var(--plum); border: 1px solid var(--lav-3); border-radius: 999px; padding: 0.5rem 1rem; min-width: 0; }
+.qsearch::placeholder { color: var(--plum-3); }
+.qlevel > p { color: var(--plum-2); }
+.qa .tag { float: right; margin-left: 0.75rem; font-size: 0.76rem; font-weight: 600; color: var(--plum-2); background: var(--lav); border-radius: 999px; padding: 0.12rem 0.55rem; white-space: nowrap; }
+.qa .eg { background: var(--lav-2); border-radius: 10px; padding: 0.6rem 0.9rem; color: var(--plum); }
+.qnone { color: var(--plum-2); padding: 1rem 0; }
+
+@media (max-width: 680px) {
+  .sheet { padding: 1.25rem 1.1rem; }
+  .mock .body { padding: 1.1rem 1rem 0.75rem; }
+  .mock .proj { grid-template-columns: minmax(0, 1fr); }
+  .qa .tag { float: none; display: inline-block; margin: 0 0 0 0.4rem; }
+}
+@media print {
+  .tabs, .qtools { display: none !important; }
+  [role="tabpanel"][hidden], .qlevel[hidden], .qa[hidden] { display: block !important; }
+  .sheet, .mock { box-shadow: none; break-inside: avoid; }
+  .qa, .drill { break-inside: avoid; }
+}

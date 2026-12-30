@@ -101,6 +101,79 @@
     }
   }
 
+  /* ---------- Guides: tabs for worked examples ---------- */
+  document.querySelectorAll("[data-tabs]").forEach((group) => {
+    const tabs = [...group.querySelectorAll('[role="tab"]')];
+    const panels = tabs.map((t) => document.getElementById(t.getAttribute("aria-controls")));
+    function pick(i, focus) {
+      tabs.forEach((t, j) => {
+        t.setAttribute("aria-selected", j === i ? "true" : "false");
+        t.tabIndex = j === i ? 0 : -1;
+        panels[j].hidden = j !== i;
+      });
+      if (focus) tabs[i].focus();
+    }
+    tabs.forEach((t, i) => {
+      t.addEventListener("click", () => pick(i));
+      t.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowRight") pick((i + 1) % tabs.length, true);
+        if (e.key === "ArrowLeft") pick((i - 1 + tabs.length) % tabs.length, true);
+      });
+    });
+    pick(0);
+  });
+
+  /* ---------- Interview guide: question bank ---------- */
+  const bank = document.getElementById("qbank");
+  if (bank && window.DKQ) {
+    bank.innerHTML = DKQ.levels.map((lv) => `
+      <section class="qlevel" data-level="${esc(lv.id)}">
+        <h3>${esc(lv.title)} <span class="visually-hidden">questions</span></h3>
+        <p>${esc(lv.note)}</p>
+        <div class="qlist">
+          ${lv.questions.map((q) => `
+            <details class="qa" data-text="${esc((q.q + " " + q.topic + " " + q.a).toLowerCase())}">
+              <summary>${esc(q.q)} <span class="tag">${esc(q.topic)}</span></summary>
+              <div><p>${esc(q.a)}</p>${q.eg ? `<p class="eg">${esc(q.eg)}</p>` : ""}</div>
+            </details>`).join("")}
+        </div>
+      </section>`).join("") + '<p class="qnone" hidden>No question matches that. Try a shorter word, such as “research” or “feedback”.</p>';
+
+    const levelBtns = [...document.querySelectorAll("[data-qlevel]")];
+    const search = document.getElementById("qsearch");
+    const none = bank.querySelector(".qnone");
+    let level = "all";
+    function apply() {
+      const term = search.value.trim().toLowerCase();
+      let shown = 0;
+      bank.querySelectorAll(".qlevel").forEach((sec) => {
+        const inLevel = level === "all" || sec.dataset.level === level;
+        let any = false;
+        sec.querySelectorAll(".qa").forEach((d) => {
+          const hit = inLevel && (!term || d.dataset.text.includes(term));
+          d.hidden = !hit;
+          if (hit) { any = true; shown++; }
+        });
+        sec.hidden = !any;
+      });
+      none.hidden = shown > 0;
+    }
+    levelBtns.forEach((b) => b.addEventListener("click", () => {
+      level = b.dataset.qlevel;
+      levelBtns.forEach((x) => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
+      apply();
+    }));
+    search.addEventListener("input", apply);
+    const all = document.getElementById("qopen");
+    all.addEventListener("click", () => {
+      const open = all.dataset.open !== "1";
+      bank.querySelectorAll(".qa").forEach((d) => { d.open = open; });
+      all.dataset.open = open ? "1" : "";
+      all.textContent = open ? "Close all answers" : "Open all answers";
+    });
+  }
+  window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach((d) => { d.open = true; }));
+
   /* ---------- Guides: copy a template, save as PDF ---------- */
   document.querySelectorAll("[data-copy]").forEach((btn) => {
     btn.addEventListener("click", async () => {

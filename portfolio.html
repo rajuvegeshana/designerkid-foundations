@@ -29,7 +29,7 @@
         <p class="crumb"><a href="index.html#career">Career kit</a> / Guide 1 of 4</p>
         <h1>Build your portfolio</h1>
         <p class="dek">Your portfolio is the proof that you can do the job. This guide shows how to pick projects and turn them into case studies people read to the end.</p>
-        <div class="acts"><button class="btn" type="button" data-print>Save as PDF</button></div>
+        <div class="acts"><button class="btn" type="button" data-print>Save as PDF</button><a class="btn" href="#case-studies">See example case studies</a><a class="btn" href="#example-portfolios">See example portfolios</a></div>
       </div>
     </div>
 
@@ -82,6 +82,15 @@
         <p>Write one sentence like the strong one for each big decision. Use the pattern <strong>because we learned X, I did Y</strong>.</p>
         <p>Also show what did not work. A first version that failed in testing, and the fix, is the most convincing part of a beginner’s case study.</p>
 
+        <h3>Try it: turn a deliverable into a decision</h3>
+        <p>Each line below only says what was made. Rewrite it in your head as “because we learned X, I did Y”, then open it to compare.</p>
+        <div class="drills">
+          <details class="drill"><summary>“I made a user journey map.”</summary><div><p><strong>Stronger:</strong> The journey map showed the worst moment was waiting with no idea when the bus would come, so the first screen shows minutes to the next bus and nothing else.</p></div></details>
+          <details class="drill"><summary>“I chose a purple color palette.”</summary><div><p><strong>Stronger:</strong> Testers missed the pay button on a busy screen, so I kept purple for the one main action on each screen and made everything else neutral.</p></div></details>
+          <details class="drill"><summary>“I did competitor analysis of five apps.”</summary><div><p><strong>Stronger:</strong> All five apps asked for sign-up before showing a menu, and three interviewees said that is where they give up, so mine lets you browse first.</p></div></details>
+          <details class="drill"><summary>“I created high-fidelity screens.”</summary><div><p><strong>Stronger:</strong> In the wireframe test, two people did not notice their saved address, so in the final UI it sits in the header of every checkout step.</p></div></details>
+        </div>
+
         <h2>Writing people will read</h2>
         <ul>
           <li><strong>Headings that tell the story.</strong> “People reorder the same lunch” says more than “Research findings”. Someone who reads only your headings should still follow the project.</li>
@@ -101,6 +110,122 @@
           <li>Add a link to the Figma prototype, set to “anyone with the link can view”.</li>
         </ul>
 
+        <h2 id="case-studies">Three example case studies</h2>
+        <p>These are short, made-up case studies written the way this guide recommends. The dashed boxes say which picture goes there. Read the headings first: they tell the story on their own.</p>
+        <div data-tabs>
+          <div class="tabs" role="tablist" aria-label="Example case studies">
+            <button type="button" role="tab" id="cst-1" aria-controls="cs-1">Course project</button>
+            <button type="button" role="tab" id="cst-2" aria-controls="cs-2">Redesign from evidence</button>
+            <button type="button" role="tab" id="cst-3" aria-controls="cs-3">Shipped work</button>
+          </div>
+
+          <div class="panel" role="tabpanel" id="cs-1" aria-labelledby="cst-1">
+            <h3>A course project, from problem to tested design</h3>
+            <p class="who">All seven parts, in order. This is the shape your own course project should take.</p>
+            <div class="sheet study">
+              <p class="name">Lunchbox: reordering a usual lunch in two taps</p>
+              <p class="contact">Course project · 4 weeks · Role: research, UX, UI, testing · Tools: Figma, FigJam</p>
+              <div class="shot">Hero image: the final home screen, large, on a plain background</div>
+              <h4><span class="part">Overview</span>Five of five testers reordered lunch in under 20 seconds</h4>
+              <p>Office workers told me choosing lunch takes longer than eating it. I designed a home screen that puts their usual order one tap away. Reordering went from over a minute to under 20 seconds in testing.</p>
+              <h4><span class="part">Problem</span>A 30-minute break, and 10 of it spent choosing</h4>
+              <p>Busy office workers need a faster way to order a lunch they already know they like, because the break is short and food apps make them search from the start every time.</p>
+              <h4><span class="part">Research</span>People order the same thing and still search for it</h4>
+              <p>I interviewed 6 office workers and ran a 32-person survey.</p>
+              <ul>
+                <li>4 of 6 order the same one or two meals every week.</li>
+                <li>Nobody used “favourites”. Most did not know it existed.</li>
+                <li>The slowest step was not paying. It was finding the dish again.</li>
+              </ul>
+              <blockquote>“I know what I want before I open the app. Then I spend five minutes proving it.”</blockquote>
+              <h4><span class="part">Define</span>One job first: reorder my usual</h4>
+              <p>My persona, Asha, orders at 12:45 between meetings. I mapped her flow and counted six steps from opening the app to paying. I chose to solve reordering first, and left discovery of new food for later.</p>
+              <div class="shot">The old flow as six boxes, with the three I removed crossed out</div>
+              <h4><span class="part">Design</span>Three decisions</h4>
+              <ul>
+                <li><strong>Because most people repeat an order,</strong> “Order again” sits above search on the home screen.</li>
+                <li><strong>Because nobody found favourites,</strong> the app remembers the last three orders without being asked.</li>
+                <li><strong>Because the break is short,</strong> the reorder card shows price and delivery time, so there is nothing to check on a second screen.</li>
+              </ul>
+              <div class="shot">Paper sketch, wireframe and final screen of the home screen, side by side</div>
+              <h4><span class="part">Test</span>My first version failed, and that fixed it</h4>
+              <p>I tested a prototype with 5 people. In version one, “Order again” was a small link under the search bar, and 4 of 5 scrolled past it. I made it a full-width card at the top and tested again. All 5 found it at once.</p>
+              <div class="shot">Before and after of the home screen, with the missed link circled</div>
+              <h4><span class="part">Outcome</span>From six steps to two</h4>
+              <p>Reordering takes two taps and under 20 seconds. Next time I would test the home screen as a sketch in week two, before spending three days on its visual design. Next I would design what happens when the usual dish is sold out.</p>
+              <p><strong>Prototype:</strong> figma.com/proto/example</p>
+            </div>
+          </div>
+
+          <div class="panel" role="tabpanel" id="cs-2" aria-labelledby="cst-2">
+            <h3>A redesign that starts from evidence</h3>
+            <p class="who">A self-started project. It works because the reason for the redesign is data, not taste.</p>
+            <div class="sheet study">
+              <p class="name">“Where is my refund?” A clearer status page</p>
+              <p class="contact">Self-started project · 2 weeks · Role: research, UX, UI, writing · Unofficial: I do not work on this product’s design team</p>
+              <div class="shot">Hero image: the old page and the new page, side by side</div>
+              <h4><span class="part">Overview</span>From 1 in 5 to 5 in 5 people who could say when the money arrives</h4>
+              <p>In my support job, the same question came in every day. I redesigned the refund status page so it answers that question before anyone has to ask.</p>
+              <h4><span class="part">Problem</span>A quarter of chats asked one question</h4>
+              <p>I sorted 120 anonymised support chats into themes. 31 of them asked only where a refund was. The page said “Processing” for up to seven days, with no date and no next step.</p>
+              <div class="shot">The sorted chats as a simple bar chart, refund status highlighted</div>
+              <h4><span class="part">Research</span>“Processing” means nothing to a worried person</h4>
+              <p>I asked 5 people to look at the old page and tell me when they would get their money. One could. The others guessed, and two said they would contact support.</p>
+              <h4><span class="part">Design</span>Three decisions</h4>
+              <ul>
+                <li><strong>Because people wanted a date,</strong> the page leads with “Expected by Friday 12 June”.</li>
+                <li><strong>Because one status hid four steps,</strong> I showed the steps as a short timeline with the current one marked.</li>
+                <li><strong>Because the bank step is outside the app’s control,</strong> the page says so in plain words and explains what to do if the date passes.</li>
+              </ul>
+              <div class="shot">The new status page with three short labels pointing at the date, timeline and help line</div>
+              <h4><span class="part">Test</span>The timeline needed fewer words</h4>
+              <p>My first timeline used the bank’s own terms, and 2 of 5 people still asked what “settlement” meant. I rewrote each step as a short sentence. In the second round, 5 of 5 could say when the money would arrive.</p>
+              <h4><span class="part">Outcome</span>What I can and cannot claim</h4>
+              <p>This was not shipped, so I cannot say it reduced chats. I can say the page now answers the question for every person I tested. If it were built, I would measure refund chats per 1,000 refunds before and after.</p>
+            </div>
+            <div class="why"><p>What to copy from this</p><ul>
+              <li>It says clearly that the project is unofficial.</li>
+              <li>The problem comes from counted evidence, and private data is anonymised.</li>
+              <li>The outcome is honest about what was and was not measured.</li>
+            </ul></div>
+          </div>
+
+          <div class="panel" role="tabpanel" id="cs-3" aria-labelledby="cst-3">
+            <h3>Shipped work, with a team and real numbers</h3>
+            <p class="who">For when you have a job. The shape is the same; the differences are the team, the constraints and the results.</p>
+            <div class="sheet study">
+              <p class="name">Getting new customers to their first invoice</p>
+              <p class="contact">Ledgerly, invoicing software · 3 months · Role: lead designer, with 1 PM and 4 engineers · Some figures rounded at the company’s request</p>
+              <div class="shot">Hero image: the new first-run screen</div>
+              <h4><span class="part">Overview</span>Activation rose from 41% to 55%</h4>
+              <p>Most new accounts never sent an invoice. We rebuilt the first ten minutes of the product around sending one real invoice, and activation rose by 14 points in a quarter.</p>
+              <h4><span class="part">Problem</span>Six in ten sign-ups left before sending anything</h4>
+              <p>“Activation” meant sending a first invoice within seven days. Product data showed 59% of new accounts never did, and most dropped out on the set-up form.</p>
+              <div class="shot">Funnel chart of the old onboarding, with the biggest drop marked</div>
+              <h4><span class="part">Research</span>People came to send one invoice today</h4>
+              <p>I interviewed 8 new customers and 4 who had left. Set-up asked for tax details, a logo and bank information before showing the product. People who had one invoice to send that afternoon gave up.</p>
+              <h4><span class="part">Constraints</span>What we could not change</h4>
+              <p>Tax details are legally required on an invoice, and the engineers had six weeks. So the question became when to ask, not whether.</p>
+              <h4><span class="part">Design</span>Three decisions</h4>
+              <ul>
+                <li><strong>Because people arrived with an invoice in mind,</strong> the first screen is a blank invoice, not a set-up form.</li>
+                <li><strong>Because details are required to send,</strong> we ask for each one at the moment it is needed, inside the invoice.</li>
+                <li><strong>Because six weeks was tight,</strong> we reused existing form components and dropped the logo upload from the first run.</li>
+              </ul>
+              <h4><span class="part">Test and launch</span>One change after testing, then a gradual release</h4>
+              <p>In tests with 6 customers, 2 did not notice their invoice had not been sent yet. We added a clear “Sent” confirmation with the client’s name. We released to 20% of sign-ups first and compared them with the rest.</p>
+              <h4><span class="part">Outcome</span>What moved, and what I would do differently</h4>
+              <p>Activation went from 41% to 55% over the quarter, and set-up questions to support fell by about a third. Pricing also changed that quarter, so not all of the lift is the design. I would involve support earlier; they already knew where people got stuck.</p>
+            </div>
+            <div class="why"><p>What to copy from this</p><ul>
+              <li>It names the team and says exactly what the designer did.</li>
+              <li>It has a constraints section. Real work always has limits, and showing them is a strength.</li>
+              <li>It is honest about what else could explain the result.</li>
+              <li>It says figures are rounded, which is a normal way to handle confidential numbers.</li>
+            </ul></div>
+          </div>
+        </div>
+
         <h2>Home page and About</h2>
         <p>The home page has one job: get someone into a case study. Give it a one-line introduction and your projects, each with a title, a line about the result and one strong image.</p>
         <div class="example">
@@ -108,6 +233,69 @@
           <p>“I’m Meera, a UI/UX designer in Bengaluru who likes turning confusing tasks into simple screens.”</p>
         </div>
         <p>On the About page add a short paragraph on your background, the tools you use, a friendly photo, your email, and links to your CV and LinkedIn. If you changed careers, say so. Skills from teaching, engineering or sales are an advantage.</p>
+
+        <h2 id="example-portfolios">Three example portfolios</h2>
+        <p>Here is how the home page looks for three made-up designers at different stages. Notice that each project line states a result, not a list of deliverables.</p>
+        <div data-tabs>
+          <div class="tabs" role="tablist" aria-label="Example portfolios">
+            <button type="button" role="tab" id="pft-1" aria-controls="pf-1">Fresh graduate</button>
+            <button type="button" role="tab" id="pft-2" aria-controls="pf-2">Career switcher</button>
+            <button type="button" role="tab" id="pft-3" aria-controls="pf-3">4 years’ experience</button>
+          </div>
+
+          <div class="panel" role="tabpanel" id="pf-1" aria-labelledby="pft-1">
+            <div class="mock">
+              <div class="bar"><i></i><i></i><i></i><span>arjunrao.example.com</span></div>
+              <div class="body">
+                <p class="intro">I’m Arjun, a UI/UX designer in Hyderabad with an engineering degree. I design simple mobile flows and I know what it takes to build them.</p>
+                <p class="links">Work · About · CV · arjun.rao@example.com</p>
+                <div class="proj"><div class="shot">The “next bus” screen</div><div><b>BusBuddy</b>Students found their next campus bus in 10 seconds, down from 50.<br><small>Course project · Research, UX, UI · 4 weeks</small></div></div>
+                <div class="proj"><div class="shot">Old and new order flow</div><div><b>Canteen pre-order</b>An order flow cut from 7 screens to 3 after watching 12 lunch orders.<br><small>Self-started redesign · UX, UI · 2 weeks</small></div></div>
+                <div class="proj"><div class="shot">The 6-field form</div><div><b>Robotics club sign-up</b>A shorter form that took sign-ups from 48 to 81.<br><small>Real work for a college club · 1 week</small></div></div>
+              </div>
+            </div>
+            <div class="why"><p>What to copy from this</p><ul>
+              <li>Three projects of three kinds: course, self-started, real work.</li>
+              <li>The introduction uses his degree as a strength.</li>
+              <li>Each line under a title is a result with a number.</li>
+            </ul></div>
+          </div>
+
+          <div class="panel" role="tabpanel" id="pf-2" aria-labelledby="pft-2">
+            <div class="mock">
+              <div class="bar"><i></i><i></i><i></i><span>meeranair.example.com</span></div>
+              <div class="body">
+                <p class="intro">I’m Meera, a UI/UX designer in Bengaluru. After three years answering support chats, I design the screens that stop people needing to ask.</p>
+                <p class="links">Work · About · CV · meera.nair@example.com</p>
+                <div class="proj"><div class="shot">The reorder home screen</div><div><b>Lunchbox</b>Reordering a usual lunch in two taps and under 20 seconds.<br><small>Course project · Research, UX, UI · 4 weeks</small></div></div>
+                <div class="proj"><div class="shot">Old and new status page</div><div><b>“Where is my refund?”</b>A status page 5 of 5 people understood, up from 1 of 5.<br><small>Self-started, from 120 support chats · 2 weeks</small></div></div>
+              </div>
+            </div>
+            <div class="why"><p>What to copy from this</p><ul>
+              <li>Two projects are enough when both are complete.</li>
+              <li>Her old career is in the first line, as the reason she is good at this.</li>
+              <li>The second project could only have come from her, which makes it memorable.</li>
+            </ul></div>
+          </div>
+
+          <div class="panel" role="tabpanel" id="pf-3" aria-labelledby="pft-3">
+            <div class="mock">
+              <div class="bar"><i></i><i></i><i></i><span>farahkhan.example.com</span></div>
+              <div class="body">
+                <p class="intro">I’m Farah, a product designer in Pune. I spend most of my time on the first week of B2B products, where customers decide whether to stay.</p>
+                <p class="links">Work · About · CV · farah.khan@example.com</p>
+                <div class="proj"><div class="shot">The new first-run screen</div><div><b>Getting customers to their first invoice</b>Activation from 41% to 55% in a quarter.<br><small>Ledgerly · Lead designer with 1 PM and 4 engineers · Shipped 2025</small></div></div>
+                <div class="proj"><div class="shot">Component overview</div><div><b>One design system for three teams</b>60 components, and a contribution process the teams still use.<br><small>Ledgerly · Designer and maintainer · Ongoing</small></div></div>
+                <div class="proj"><div class="shot">Checkout, before and after</div><div><b>Grocery checkout</b>Cart abandonment down from 68% to 59%.<br><small>Studio North for a grocery client · UI designer · Shipped 2023</small></div></div>
+              </div>
+            </div>
+            <div class="why"><p>What to copy from this</p><ul>
+              <li>She has a focus, and says it in the first line.</li>
+              <li>Every project says “shipped”, the team, and her part in it.</li>
+              <li>Student work has gone. Three recent projects replaced it.</li>
+            </ul></div>
+          </div>
+        </div>
 
         <h2>Where to build it</h2>
         <div class="table-wrap"><table>
@@ -120,6 +308,39 @@
           </tbody>
         </table></div>
         <p>Start with whichever one you can finish. A published portfolio on Behance is worth more than a perfect one that is still in progress.</p>
+
+        <h2 id="confidential">If your work is confidential</h2>
+        <p>Freelance and company work is often covered by an agreement not to share it. You can still show how you think.</p>
+        <ul>
+          <li><strong>Ask first.</strong> Many clients agree if you leave out names and numbers.</li>
+          <li><strong>Change the details.</strong> Rename the product, swap the brand colors, replace real data with invented data, and say that you did.</li>
+          <li><strong>Round the figures.</strong> “Activation rose by about a third” protects the company and still shows a result.</li>
+          <li><strong>Show the process, hide the screens.</strong> Sketches, flows and what you learned are rarely secret.</li>
+          <li><strong>Use a password only as a last resort,</strong> and put it in your CV or application so nobody has to ask.</li>
+        </ul>
+
+        <h2 id="presenting">Presenting it to someone</h2>
+        <p>In an interview you will walk through one case study aloud, so build the page with that in mind.</p>
+        <ul>
+          <li>One idea for each screenful, so you are never scrolling while you talk.</li>
+          <li>Start with the result, then go back to the problem.</li>
+          <li>Keep a short version ready: the same project in two minutes, for when time runs out.</li>
+          <li>Know where everything is. Fumbling for a screen costs more than a missing one.</li>
+        </ul>
+        <p>The <a href="interview.html">interview guide</a> has a minute-by-minute plan for the walkthrough.</p>
+
+        <h2 id="real-portfolios">Real portfolios to study</h2>
+        <p>Look at ten real portfolios before you finish yours. For each one, notice what you understood in the first ten seconds, and where you stopped reading.</p>
+        <ul>
+          <li><a href="https://www.bestfolios.com/" target="_blank" rel="noopener">Bestfolios</a>: a gallery of designer portfolios and case studies.</li>
+          <li><a href="https://www.casestudy.club/" target="_blank" rel="noopener">Case Study Club</a>: a collection of UX case studies, useful for seeing how others structure a story.</li>
+          <li><a href="https://www.cofolios.com/" target="_blank" rel="noopener">Cofolios</a>: portfolios from students and interns, which is the closest comparison for a first job.</li>
+          <li>Behance: search “UX case study” and sort by most appreciated.</li>
+        </ul>
+        <p>Borrow structure, never words or screens. Reviewers recognise a copied case study quickly.</p>
+
+        <h2 id="keep-it-current">Keep it current</h2>
+        <p>A portfolio is never finished. After each project, add it and remove your weakest one. Every few months, open your own site on a phone in a private window and read it as a stranger would. Fix the first thing that confuses you.</p>
 
         <h2>Common mistakes</h2>
         <ul>

@@ -22,6 +22,10 @@ Edit `assets/materials.js`. The comment at the top explains each field.
 
 Copy one of the guide pages, change the title and text, then add a link to it in the Career kit list in `index.html`.
 
+## Add an interview question
+
+Edit `assets/questions.js`. Copy a line inside Basic, Advanced or Experienced and change the text. If you add or remove questions, update the count in the Question bank paragraph of `interview.html`.
+
 ## Before sharing with students
 
 The session slides and the class file open in Figma. Set each one to "Anyone with the link can view", or students will be asked to log in and request access.
